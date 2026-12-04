@@ -4,6 +4,8 @@
 
 # Starlight Cartographer
 
+Bounty: [Make the best space exploration game](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 A space exploration game for the [make.fun competition](https://make.fun/c/best-space-exploration-game-20261204-1200): pilot a small survey ship across a star map, fly to planets, scan them, collect resources, manage fuel, and fill a discovery log. Chart all 8 worlds to complete the survey.
 
 ## How to play
